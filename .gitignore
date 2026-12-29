@@ -18,3 +18,9 @@ Thumbs.db
 npm-debug.log*
 coverage/
 python/__pycache__/
+
+# Security & cache hygiene
+.env
+.env.*
+!.env.example
+security-artifacts/
